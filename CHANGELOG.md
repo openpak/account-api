@@ -1,5 +1,12 @@
 # Changelog: account-api
 
+## v0.4.0
+
+Adds canonical official-account metadata and player preferences (`openpak/prds#588`):
+`GetAccountResponse.is_official = 16`, `Friend.is_official = 5`, `DenialReason.DENIAL_REASON_OFFICIAL_ACCOUNT = 6`,
+`Identity.GetPreferences` / `Identity.UpdatePreferences` (`AccountPreferences`: `mute_official_notifications`, `opt_out_official_gifts`),
+and documents the silent `friend_changed` event type in `InvalidationEvent.type`.
+
 ## v0.3.1
 
 Documentation only: `GetPlayHistoryRequest.limit = -1` means every title (account v0.23.0). No wire change.

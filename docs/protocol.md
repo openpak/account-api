@@ -4,9 +4,9 @@ The account core's gRPC API is defined in `openpak/account/v1/*.proto`:
 
 | File | Covers |
 | --- | --- |
-| `account.proto` | Accounts, profiles, handles, links, second factor, deletion |
+| `account.proto` | Accounts, profiles, handles, links, second factor, deletion, official-account preferences |
 | `registration.proto` | Registration |
-| `social.proto` | Friends, requests, blocks |
+| `social.proto` | Friends (including `is_official`), requests, blocks, interaction checks |
 | `sessions_invitations.proto` | Sessions and invitations |
 | `events.proto` | Event streams |
 | `media.proto` | Media |
